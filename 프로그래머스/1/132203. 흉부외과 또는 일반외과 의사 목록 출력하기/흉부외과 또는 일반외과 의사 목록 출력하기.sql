@@ -2,4 +2,4 @@
 SELECT DR_NAME, DR_ID, MCDP_CD, HIRE_YMD
 from doctor
 where MCDP_CD in ('CS', 'GS')
-order by HIRE_YMD desc;
+order by HIRE_YMD desc, DR_NAME asc;
