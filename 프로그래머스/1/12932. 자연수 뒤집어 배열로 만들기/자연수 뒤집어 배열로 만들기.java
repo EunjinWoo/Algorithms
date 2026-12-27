@@ -6,7 +6,7 @@ class Solution {
         int[] answer = new int[nStr.length()];
         
         for (int i=0; i<nStr.length(); i++) {
-            answer[i] = (int) nStr.charAt(nStr.length()-1-i) - '0';
+            answer[i] = nStr.charAt(nStr.length()-1-i) - '0';
         }
         
         return answer;
